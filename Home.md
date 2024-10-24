@@ -1,6 +1,6 @@
 ![ColdTracker](https://imgur.com/U8vZF1V.gif)
 --
-## 🪙 What is ColdTracker?
+## 🕓 What is ColdTracker?
 - ColdTracker is an advanced Minecraft plugin that enhances the management of staff members time spent on the server.
 - This plugin provides an accurate way to track staff members active hours, saving all their play sessions in a database to evaluate each member's contribution to community activities.
 - Full `SQLite` database support.

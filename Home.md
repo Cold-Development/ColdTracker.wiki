@@ -16,4 +16,6 @@ If you need any help with PremiumPoints plugin, including any questions bugs or 
 After finishing these steps, you should be able to see `~/plugins/ColdTracker` directory, which contains all files that may interest you.<br>
 
 ## 🤝 Dependencies
-This plugin is depending for [**`LuckPerms`**](https://luckperms.net/). LuckPermsAPI is used to check an offline player for its permissions.
+This plugin is depending for [**`LuckPerms`**](https://luckperms.net/). LuckPermsAPI is used to check an offline / online player for its permissions.<br>
+ColdTracker adopted soft dependency for [**`NuVotifier`**](https://www.spigotmc.org/resources/nuvotifier.13449/), most popular voting plugin. 
+- NuVotifier soft dependency is used to track votes of an offline / online player.

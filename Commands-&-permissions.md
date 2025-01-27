@@ -5,8 +5,12 @@ Command | Description | Permission Node
 /coldtracker help | Displays a list of the plugin's commands. | N/A  
 /coldtracker reload | Reloads configuration and locale files and applies any saved changes made. | coldtracker.reload
 /coldtracker dump | Dump the data from database to Gist. | coldtracker.dump
+/coldtracker export | Export the data from database to local yml file. | coldtracker.export
 /coldtracker wipe | Wipe the current database. | coldtracker.wipe
+/coldtracker showtime <playerName> | Display user's playtime. | coldtracker.showtime
+/coldtracker showvotes <playerName> | Display user's total votes. | coldtracker.showvotes
 N/A | Grant this permission to the player / group of players (e.g Moderator) to start tracking their time. | coldtracker.tracktime
+N/A | Grant this permission to the player / group of players (e.g Moderator) to start tracking their votes. | coldtracker.trackvote
 
 - Permission to user: `/lp user <playername> permission set coldtracker.tracktime true`
 - Permission for an entire group: `/lp group <rankName> permission set coldtracker.tracktime true`

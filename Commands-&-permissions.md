@@ -9,6 +9,8 @@ Command | Description | Permission Node
 /coldtracker wipe | Wipe the current database. | coldtracker.wipe
 /coldtracker showtime <playerName> | Display user's playtime. | coldtracker.showtime
 /coldtracker showvotes <playerName> | Display user's total votes. | coldtracker.showvotes
+/coldtracker stats | Display self stats. | coldtracker.stats
+/coldtracker stats <playerName> | Display user's stats. | coldtracker.stats.other
 N/A | Grant this permission to the player / group of players (e.g Moderator) to start tracking their time. | coldtracker.tracktime
 N/A | Grant this permission to the player / group of players (e.g Moderator) to start tracking their votes. | coldtracker.trackvote
 
